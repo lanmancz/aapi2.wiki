@@ -1,1 +1,3 @@
 Welcome to the aapi2 wiki!
+
+Not much here, huh ? :-) I will try to document this but check out the example script meanwhile, it should give you an idea how to use this module.
