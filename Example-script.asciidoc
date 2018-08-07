@@ -1,4 +1,7 @@
 This is a simple example script. It creates a window, some components and demonstrates how you can use component callbacks to get properties of components, manupilate them or use them in any other way you need.
+
+> Be careful what you write in the properties. There is very little fool-proof checking inside the module so if you write something dumb there something dumb will happen :-)
+
 ```
 require("aapi2")
 local i = nil	-- Instance handle
