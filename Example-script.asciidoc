@@ -1,3 +1,4 @@
+This is a simple example script. It creates a window, some components and demonstrates how you can use component callbacks to get properties of components, manupilate them or use them in any other way you need.
 ```
 local i = nil	-- Instance handle
 local w = nil	-- Window handle
