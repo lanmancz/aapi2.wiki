@@ -13,3 +13,8 @@
 
 **v2.05:**
 - Fixed window focus bug
+
+**v2.06:**
+- Added "readout" object
+- Added "SetComponentValue" and "GetComponentValue" functions+
+- Fixed progress bar mouse wheel control bug
