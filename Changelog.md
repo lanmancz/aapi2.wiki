@@ -18,3 +18,6 @@
 - Added "readout" object
 - Added "SetComponentValue" and "GetComponentValue" functions+
 - Fixed progress bar mouse wheel control bug
+
+**v2.07:**
+- Added ["table"]["selection"]["control"] property for tables
